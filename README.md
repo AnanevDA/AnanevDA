@@ -13,7 +13,7 @@ SQL (PostgreSQL) • Python (pandas, matplotlib, seaborn, scipy, statmodels) •
 
 ## Контакты
 Если у вас есть вопросы или предложения - пишите в Telegram.
-Я открыт к стажировке и готов учиться новому.
+Я открыт к работе или стажировке и готов учиться новому.
 
 Telegram: @aev_hs
 
