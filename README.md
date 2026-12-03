@@ -17,6 +17,10 @@ SQL (PostgreSQL) • Python (pandas, matplotlib, seaborn, scipy, statmodels) •
 
 Telegram: @aev_hs
 
+![Uploading image.png…]()
+
+
+
 <!--
 **AnanevDA/AnanevDA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
